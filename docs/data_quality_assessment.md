@@ -177,3 +177,15 @@ No obvious email formatting issues were found.
 
 **Note:**
 This validation checks only the structure of the email addresses and does not verify whether the addresses actually exist or are active.
+
+### 13. Employee Identifier Validation
+
+The `employee` column was checked for missing, empty, and duplicate values.
+
+**Findings:**
+- No missing or empty employee identifiers were found.
+- All 1,020 employee identifiers are unique.
+- Sample values follow a consistent `EMP` followed by numeric digits pattern.
+
+**Conclusion:**
+The `employee` column appears suitable for use as a unique record identifier.

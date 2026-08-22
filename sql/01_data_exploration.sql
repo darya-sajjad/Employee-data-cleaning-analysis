@@ -158,3 +158,12 @@ ORDER BY digit_count;
 SELECT email
 FROM employees_raw
 WHERE email !~ '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$';
+
+-- Check for missing or empty employee identifiers
+SELECT
+    employee,
+    COUNT(*) AS record_count
+FROM employees_raw
+WHERE employee IS NULL
+   OR TRIM(employee) = ''
+GROUP BY employee;
